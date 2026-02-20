@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMC Hustle Blueprint Demo</title>
+  <link rel="stylesheet" href="../dist/cmc-blueprint.css" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #f1f5f9; }
+    .shell { max-width: 1060px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <h1>Cash Money Culture — Hustle Blueprint Generator</h1>
+    <div id="cmc-blueprint"></div>
+  </main>
+  <script src="../dist/cmc-blueprint.js"></script>
+  <script>
+    window.CMCBlueprint.mount('#cmc-blueprint', {
+      brandName: 'Cash Money Culture',
+      theme: 'light',
+      onLeadCaptured(email, payload) {
+        console.log('Lead captured:', email, payload);
+      }
+    });
+  </script>
+</body>
+</html>
