@@ -1,0 +1,15 @@
+/* Optional host-page styles for CMC Blueprint embed container */
+#cmc-blueprint {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+#cmc-blueprint, #cmc-blueprint * {
+  box-sizing: border-box;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  #cmc-blueprint, #cmc-blueprint * { visibility: visible; }
+  #cmc-blueprint { position: absolute; inset: 0; max-width: none; }
+}
